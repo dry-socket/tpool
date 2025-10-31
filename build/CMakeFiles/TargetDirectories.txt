@@ -1,0 +1,4 @@
+/home/msdude/tpool/build/CMakeFiles/tpool.dir
+/home/msdude/tpool/build/CMakeFiles/test.dir
+/home/msdude/tpool/build/CMakeFiles/edit_cache.dir
+/home/msdude/tpool/build/CMakeFiles/rebuild_cache.dir
